@@ -1,0 +1,15 @@
+# Excel datasets
+*.xlsx
+*.xls
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio temporary files
+.Rproj.user/
+
+# Operating system files
+.DS_Store
+Thumbs.db
